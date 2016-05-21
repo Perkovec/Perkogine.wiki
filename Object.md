@@ -32,13 +32,13 @@ Perkogine.Object( [parameters]() )
 
 #### Methods
 
-.[translate]() ( [distance]():``number`` ) : [Object]()
+.[translate]() ( [distance]():``number`` ) : [this]()
 
-.[rotate]() ( [angle]():``number`` ) : [Object]()
+.[rotate]() ( [angle]():``number`` ) : [this]()
 
-.[rotateAround]() ( [origin]():``Vector2D``, [angle]():``number`` ) : [Object]()
+.[rotateAround]() ( [origin]():``Vector2D``, [angle]():``number`` ) : [this]()
 
-.[copy]() ( [original]():``Object`` ) : [Object]()
+.[copy]() ( [original]():``Object`` ) : [this]()
 
-.[clone]() ( ) : [Object]()
+.[clone]() ( ) : [this]()
 
