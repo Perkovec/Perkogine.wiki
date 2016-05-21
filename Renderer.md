@@ -1,3 +1,5 @@
+> [Wiki](Home) &#9656; [API Reference](API-Reference) &#9656; [Core](Core) &#9656; Renderer
+
 Renderer displayer you scenes using canvas.
 #### Example
 ```javascript
