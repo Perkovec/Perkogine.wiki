@@ -1,6 +1,14 @@
+> [Wiki](Home) &#9656; [API Reference](API-Reference) &#9656; [Core](Core) &#9656; Scene
+
 This is where you place objects.
+
+#### Example
+```javascript
+var scene = new Scene();
+```
+
 #### Constructor
-Perkogine.Renderer( )
+Perkogine.Scene( )
 
 #### Properties
 .[objects]()
