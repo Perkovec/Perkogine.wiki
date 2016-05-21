@@ -4,7 +4,7 @@ This is where you place objects.
 
 #### Example
 ```javascript
-var scene = new Scene();
+var scene = new Perkogine.Scene();
 ```
 
 #### Constructor
