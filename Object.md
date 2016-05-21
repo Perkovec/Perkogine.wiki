@@ -1,3 +1,5 @@
+> [Wiki](Home) &#9656; [API Reference](API-Reference) &#9656; [Objects](Objects) &#9656; Object
+
 Base class for scene objects
 #### Constructor
 Perkogine.Object( [parameters]() )
