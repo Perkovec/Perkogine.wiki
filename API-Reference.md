@@ -40,7 +40,7 @@ Everything in Perkogine is scoped under the "Perkogine" namespace.
 #### [Math](Math)
 * [Math](Math-functions)
     * [Math.UUID](Math-functions#methods)
-* [Vector2D](Vector2D}
+* [Vector2D](Vector2D)
     * [constructor](Vector2D#constructor)
     * [Vector2D.set](Vector2D#methods)
     * [Vector2D.clone](Vector2D#methods)
