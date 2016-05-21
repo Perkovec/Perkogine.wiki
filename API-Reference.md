@@ -24,7 +24,7 @@ Everything in Perkogine is scoped under the "Perkogine" namespace.
 * Keyboard
 
 # API
-#### Core
+#### [Core](Core)
 * Renderer
     * constructor
     * Renderer.clear
