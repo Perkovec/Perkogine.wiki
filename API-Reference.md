@@ -1,8 +1,8 @@
 Everything in Perkogine is scoped under the "Perkogine" namespace.
 
 **[Core](#core)**
-* Renderer
-* Scene
+* [Renderer](Renderer)
+* [Scene](Scene)
 
 **[Math](#math)**
 * Math
