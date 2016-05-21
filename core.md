@@ -1,4 +1,4 @@
-> [Wiki](Home) &#9656; [API Reference](API-Reference) &#9656; Core
+> [Wiki](Home) &#9656; [API Reference](API-Reference) &#9656; core
 
 Classes:
 * [Renderer](Renderer)
