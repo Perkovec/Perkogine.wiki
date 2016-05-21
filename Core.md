@@ -1,3 +1,3 @@
 Classes:
-* Renderer
+* [Renderer](Renderer)
 * Scene
