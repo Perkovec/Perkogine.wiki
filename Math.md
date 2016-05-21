@@ -1,4 +1,4 @@
-> [Wiki](Home) &#9656; [API Reference](API-Reference) &#9656; Math
+> [Wiki](Home) &#9656; [API Reference](API-Reference) &#9656; math
 
 Classes:
 * [Math](Math)
