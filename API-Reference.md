@@ -1,3 +1,5 @@
+> [Wiki](Home) &#9656; API Reference
+
 Everything in Perkogine is scoped under the "Perkogine" namespace.
 
 **[Core](#core)**
