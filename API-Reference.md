@@ -7,8 +7,8 @@ Everything in Perkogine is scoped under the "Perkogine" namespace.
 * [Scene](Scene)
 
 **[Math](#math)**
-* Math
-* Vector2D
+* [Math](Math-functions)
+* [Vector2D](Vector2D)
 
 **[Objects](#objects)**
 * Object
@@ -37,31 +37,31 @@ Everything in Perkogine is scoped under the "Perkogine" namespace.
     * [Scene.Add](Scene#methods)
     * [Scene.Remove](Scene#methods)
 
-#### Math
-* Math
-    * Renderer.UUID
-* Vector2D
-    * constructor
-    * Vector2D.set
-    * Vector2D.clone
-    * Vector2D.copy
-    * Vector2D.distanceTo
-    * Vector2D.add
-    * Vector2D.addScalar
-    * Vector2D.multiply
-    * Vector2D.multiplyScalar
-    * Vector2D.sub
-    * Vector2D.subScalar
-    * Vector2D.divide
-    * Vector2D.divideScalar
-    * Vector2D.clamp
-    * Vector2D.clampScalar
-    * Vector2D.negate
-    * Vector2D.length
-    * Vector2D.setLength
-    * Vector2D.clampLength
-    * Vector2D.clampXProp
-    * Vector2D.clampYProp
+#### [Math](Math)
+* [Math](Math-functions)
+    * [Math.UUID](Math-functions#methods)
+* [Vector2D](Vector2D}
+    * [constructor](Vector2D#constructor)
+    * [Vector2D.set](Vector2D#methods)
+    * [Vector2D.clone](Vector2D#methods)
+    * [Vector2D.copy](Vector2D#methods)
+    * [Vector2D.distanceTo](Vector2D#methods)
+    * [Vector2D.add](Vector2D#methods)
+    * [Vector2D.addScalar](Vector2D#methods)
+    * [Vector2D.multiply](Vector2D#methods)
+    * [Vector2D.multiplyScalar](Vector2D#methods)
+    * [Vector2D.sub](Vector2D#methods)
+    * [Vector2D.subScalar](Vector2D#methods)
+    * [Vector2D.divide](Vector2D#methods)
+    * [Vector2D.divideScalar](Vector2D#methods)
+    * [Vector2D.clamp](Vector2D#methods)
+    * [Vector2D.clampScalar](Vector2D#methods)
+    * [Vector2D.negate](Vector2D#methods)
+    * [Vector2D.length](Vector2D#methods)
+    * [Vector2D.setLength](Vector2D#methods)
+    * [Vector2D.clampLength](Vector2D#methods)
+    * [Vector2D.clampXProp](Vector2D#methods)
+    * [Vector2D.clampYProp](Vector2D#methods)
 
 #### Objects
 * Object
