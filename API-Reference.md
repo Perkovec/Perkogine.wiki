@@ -25,15 +25,15 @@ Everything in Perkogine is scoped under the "Perkogine" namespace.
 
 # API
 #### [Core](Core)
-* Renderer
-    * constructor
-    * Renderer.clear
-    * Renderer.Render
-    * Renderer.enableLockPointer
-* Scene
-    * constructor
-    * Scene.Add
-    * Scene.Remove
+* [Renderer](Renderer)
+    * [constructor](Renderer#constructor)
+    * [Renderer.clear](Renderer#methods)
+    * [Renderer.Render](Renderer#methods)
+    * [Renderer.enableLockPointer](Renderer#methods)
+* [Scene](Scene)
+    * [constructor](Scene#constructor)
+    * [Scene.Add](Scene#methods)
+    * [Scene.Remove](Scene#methods)
 
 #### Math
 * Math
