@@ -19,8 +19,8 @@ Everything in Perkogine is scoped under the "Perkogine" namespace.
 * [Text](Text)
 
 **[Managers](#managers)**
-* CountManager
-* AssetManager
+* [CountManager](CountManager)
+* [AssetManager](AssetManager)
 
 **[Modules](#modules)**
 * Keyboard
@@ -87,13 +87,13 @@ Everything in Perkogine is scoped under the "Perkogine" namespace.
     * [constructor](Text#constructor)
     * [Text.clone](Text#methods)
 
-#### Managers
-* CountManager
-    * constructor
-    * CountManager.tick
-* AssetManager
-    * constructor
-    * AssetManager.loadImages
+#### [Managers](Managers)
+* [CountManager](CountManager)
+    * [constructor](CountManager#constructor)
+    * [CountManager.tick](CountManager#methods)
+* [AssetManager](AssetManager)
+    * [constructor](AssetManager#constructor)
+    * [AssetManager.loadImages](AssetManager#methods)
 
 
 #### Modules
