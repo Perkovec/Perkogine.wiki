@@ -23,7 +23,7 @@ Everything in Perkogine is scoped under the "Perkogine" namespace.
 * [AssetManager](AssetManager)
 
 **[Modules](#modules)**
-* Keyboard
+* [Keyboard](Keyboard)
 
 # API
 #### [Core](Core)
@@ -96,6 +96,6 @@ Everything in Perkogine is scoped under the "Perkogine" namespace.
     * [AssetManager.loadImages](AssetManager#methods)
 
 
-#### Modules
-* Keyboard
-    * constructor
+#### [Modules](Modules)
+* [Keyboard](Keyboard)
+    * [constructor](Keyboard#constructor)
