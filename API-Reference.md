@@ -11,12 +11,12 @@ Everything in Perkogine is scoped under the "Perkogine" namespace.
 * [Vector2D](Vector2D)
 
 **[Objects](#objects)**
-* Object
-* Circle
-* Ellipse
-* Rectangle
-* PathShape
-* Text
+* [Object](Object)
+* [Circle](Circle)
+* [Ellipse](Ellipse)
+* [Rectangle](Rectangle)
+* [PathShape](PathShape)
+* [Text](Text)
 
 **[Managers](#managers)**
 * CountManager
@@ -64,28 +64,28 @@ Everything in Perkogine is scoped under the "Perkogine" namespace.
     * [Vector2D.clampYProp](Vector2D#methods)
 
 #### Objects
-* Object
-    * constructor
-    * Object.translate
-    * Object.rotate
-    * Object.rotateAround
-    * Object.copy
-    * Object.clone
-* Circle
-    * constructor
-    * Circle.clone
-* Ellipse
-    * constructor
-    * Ellipse.clone
-* Rectangle
-    * constructor
-    * Rectangle.clone
-* PathShape
-    * constructor
-    * PathShape.clone
-* Text
-    * constructor
-    * Text.clone
+* [Object](Object)
+    * [constructor](Object#constructor)
+    * [Object.translate](Object#methods)
+    * [Object.rotate](Object#methods)
+    * [Object.rotateAround](Object#methods)
+    * [Object.copy](Object#methods)
+    * [Object.clone](Object#methods)
+* [Circle](Circle)
+    * [constructor](Circle#constructor)
+    * [Circle.clone](Circle#methods)
+* [Ellipse](Ellipse)
+    * [constructor](Ellipse#constructor)
+    * [Ellipse.clone](Ellipse#methods)
+* [Rectangle](Rectangle)
+    * [constructor](Rectangle#constructor)
+    * [Rectangle.clone](Rectangle#methods)
+* [PathShape](PathShape)
+    * [constructor](PathShape#constructor)
+    * [PathShape.clone](PathShape#methods)
+* [Text](Text)
+    * [constructor](Text#constructor)
+    * [Text.clone](Text#methods)
 
 #### Managers
 * CountManager
