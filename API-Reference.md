@@ -63,7 +63,7 @@ Everything in Perkogine is scoped under the "Perkogine" namespace.
     * [Vector2D.clampXProp](Vector2D#methods)
     * [Vector2D.clampYProp](Vector2D#methods)
 
-#### Objects
+#### [Objects](Objects)
 * [Object](Object)
     * [constructor](Object#constructor)
     * [Object.translate](Object#methods)
