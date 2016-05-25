@@ -16,6 +16,7 @@
     - [Rectangle](Rectangle)
     - [PathShape](PathShape)
     - [Text](Text)
+    - [Line](Line)
 - [Managers](Managers)
     - [CountManager](CountManager)
     - [AssetsManager](AssetsManager)
