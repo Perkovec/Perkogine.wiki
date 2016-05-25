@@ -17,6 +17,7 @@ Everything in Perkogine is scoped under the "Perkogine" namespace.
 * [Rectangle](Rectangle)
 * [PathShape](PathShape)
 * [Text](Text)
+* [Line](Line)
 
 **[Managers](#managers)**
 * [CountManager](CountManager)
@@ -86,6 +87,9 @@ Everything in Perkogine is scoped under the "Perkogine" namespace.
 * [Text](Text)
     * [constructor](Text#constructor)
     * [Text.clone](Text#methods)
+* [Line](Line)
+    * [constructor](Line#constructor)
+    * [Line.clone](Line#methods)
 
 #### [Managers](Managers)
 * [CountManager](CountManager)
