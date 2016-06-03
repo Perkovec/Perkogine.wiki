@@ -4,3 +4,4 @@ Classes:
 * [Renderer](Renderer)
 * [Scene](Scene)
 * [Color](Color)
+* [Utils](Utils)
