@@ -6,6 +6,7 @@ Everything in Perkogine is scoped under the "Perkogine" namespace.
 * [Renderer](Renderer)
 * [Scene](Scene)
 * [Color](Color)
+* [Utils](Utils)
 
 **[Math](#math)**
 * [Math](Math-functions)
@@ -47,6 +48,9 @@ Everything in Perkogine is scoped under the "Perkogine" namespace.
     * [Scene.getHEX](Scene#methods)
     * [Scene.getHEXString](Scene#methods)
     * [Scene.toArray](Scene#methods)
+* [Utils](Utils)
+    * [Utils.oneArray](Utils#methods)
+    * [Utils.repeatArray](Utils#methods)
 
 #### [Math](Math)
 * [Math](Math-functions)
