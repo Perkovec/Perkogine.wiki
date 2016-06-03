@@ -19,6 +19,7 @@
     - [PathShape](PathShape)
     - [Text](Text)
     - [Line](Line)
+    - [Image](Image)
 - [Managers](Managers)
     - [CountManager](CountManager)
     - [AssetsManager](AssetsManager)
