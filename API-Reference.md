@@ -20,6 +20,8 @@ Everything in Perkogine is scoped under the "Perkogine" namespace.
 * [PathShape](PathShape)
 * [Text](Text)
 * [Line](Line)
+* [Image](Image)
+* [Sprite](Sprite)
 
 **[Managers](#managers)**
 * [CountManager](CountManager)
@@ -104,6 +106,13 @@ Everything in Perkogine is scoped under the "Perkogine" namespace.
 * [Line](Line)
     * [constructor](Line#constructor)
     * [Line.clone](Line#methods)
+* [Image](Image)
+    * [constructor](Image#constructor)
+    * [Image.clone](Image#methods)
+* [Sprite](Sprite)
+    * [constructor](Sprite#constructor)
+    * [Sprite.clone](Sprite#methods)
+    * [Sprite.run](Sprite#methods)
 
 #### [Managers](Managers)
 * [CountManager](CountManager)
