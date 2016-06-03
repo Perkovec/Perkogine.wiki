@@ -7,3 +7,5 @@ Classes:
 * [Rectangle](Rectangle)
 * [PathShape](PathShape)
 * [Text](Text)
+* [Line](Line)
+* [Image](Image)
