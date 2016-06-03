@@ -20,6 +20,7 @@
     - [Text](Text)
     - [Line](Line)
     - [Image](Image)
+    - [Sprite](Sprite)
 - [Managers](Managers)
     - [CountManager](CountManager)
     - [AssetsManager](AssetsManager)
