@@ -9,3 +9,4 @@ Classes:
 * [Text](Text)
 * [Line](Line)
 * [Image](Image)
+* [Sprite](Sprite)
