@@ -6,6 +6,7 @@
 - [Core](Core)
     - [Renderer](Renderer)
     - [Scene](Scene)
+    - [Color](Color)
 - [Math](Math)
     - [Math](Math-functions)
     - [Vector2D](Vector2D)
